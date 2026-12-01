@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>My Library</h1>
+    <div class="Library-container"></div>
+    <button command="show-modal" commandfor="my-dialog">Add Book</button>
+    <dialog id="my-dialog">
+        <form id="book-form">
+            <legend>Add Book</legend>
+            <label >Book Name</label>
+            <input type="text" id="book_name">
+            <label >Book Author</label>
+            <input type="text" id="book_author">
+            <label >Book Pages</label>
+            <input type="text" id="book_pages">
+            <label >Read</label>
+            <input type="checkbox" id="book_read">
+            <button type="submit">Submit</button>
+        </form>
+    </dialog>
+</body>
+<script src="script.js"></script>
+</html>
